@@ -1,50 +1,5 @@
 [
   {
-    "title": "Ark sells $6.8 million in its own bitcoin ETF as BTC dips below $59,000",
-    "link": "https://www.theblock.co/news/business/2026-11-25-ark-sells-own-bitcoin-btc-dips-446109",
-    "published_date": "2026-11-25T14:09:54.896682"
-  },
-  {
-    "title": "‘Don’t mess with X,’ Elon Musk says after platform secures default judgment in alleged bitcoin content-farm case",
-    "link": "https://www.theblock.co/news/regulation/2026-11-25-dont-mess-with-x-elon-musk-says-after-platform-secures-default-judgment-in-alleged-bitcoin-content-farm-case-446151",
-    "published_date": "2026-11-25T14:09:55.162600"
-  },
-  {
-    "title": "Bitcoin, ether get CFTC staff nod for expense requirements, Ethereum Foundation doubles security team, and more",
-    "link": "https://www.theblock.co/newsletters/the-daily/2026-11-25-bitcoin-ether-cftc-staff-nod-ethereum-foundation-doubles-security-team-more-crypto-news-446074",
-    "published_date": "2026-11-25T14:09:55.445168"
-  },
-  {
-    "title": "EU proposes $54.7 billion fund for AI, quantum startups alongside post-quantum security push",
-    "link": "https://www.coindesk.com/business/2026/11/25/eu-proposes-usd54-7-billion-fund-for-ai-quantum-startups-alongside-post-quantum-security-push",
-    "published_date": "2026-11-25T14:09:56.183425"
-  },
-  {
-    "title": "Hong Kong Monetary Authority launches digital asset platform for tokenized debt securities",
-    "link": "https://www.theblock.co/news/regulation/2026-11-25-hong-kong-debt-securities-tokenization-446132",
-    "published_date": "2026-11-25T14:09:58.762993"
-  },
-  {
-    "title": "Bitcoin miners hit by hashrate hijacking attack exploiting unencrypted connections",
-    "link": "https://www.theblock.co/news/ecosystems/2026-11-25-bitcoin-miners-hit-hashrate-hijacking-attack-exploiting-unencrypted-connections-446723",
-    "published_date": "2026-11-25T23:13:26.288926"
-  },
-  {
-    "title": "Fidelity files for spot Chainlink ETF with planned Nasdaq listing",
-    "link": "https://www.theblock.co/news/business/2026-11-25-fidelity-chainlink-etf-nasdaq-listing-446735",
-    "published_date": "2026-11-25T23:13:26.601355"
-  },
-  {
-    "title": "Hyperliquid’s HYPE will join bitcoin, ether and more in Franklin Templeton’s crypto ETF",
-    "link": "https://www.theblock.co/news/markets/2026-11-25-franklin-templeton-ezpz-etf-adds-hyperliquid-hype-446686",
-    "published_date": "2026-11-25T23:13:26.920411"
-  },
-  {
-    "title": "Sens. Warren, Van Hollen lead push to scrap SEC’s Regulation Crypto and innovation exemption",
-    "link": "https://www.theblock.co/news/regulation/2026-11-25-warren-van-hollen-lead-push-scrap-sec-regulation-crypto-innovation-exemption-446756",
-    "published_date": "2026-11-25T23:13:27.225865"
-  },
-  {
     "title": "House Committee advances Strategic Bitcoin Reserve bill with narrow path to passage",
     "link": "https://www.theblock.co/news/regulation/2026-11-25-house-committee-advances-strategic-bitcoin-reserve-bill-446778",
     "published_date": "2026-11-26T05:20:08.873166"
@@ -173,5 +128,30 @@
     "title": "Fidelity confirms Hyperliquid Fund trust filing, stays quiet on spot HYPE ETF plans",
     "link": "https://www.theblock.co/news/markets/2026-12-01-fidelity-confirms-hyperliquid-fund-trust-filing-quiet-spot-hype-etf-plans-448272",
     "published_date": "2026-12-02T04:12:00.461793"
+  },
+  {
+    "title": "Trump-linked USD1’s administrator moves $28 million out of Binance hacker’s wallet",
+    "link": "https://www.coindesk.com/markets/2026/12/02/trump-linked-usd1-s-administrator-moves-usd28-million-out-of-binance-hacker-s-wallet",
+    "published_date": "2026-12-03T04:09:17.129199"
+  },
+  {
+    "title": "Fireblocks Pitches a Quantum-Safe Bitcoin Fix That Needs No Network Upgrade",
+    "link": "https://decrypt.co/384288/fireblocks-quantum-safe-bitcoin-fix-needs-no-network-upgrade",
+    "published_date": "2026-12-03T04:09:17.628243"
+  },
+  {
+    "title": "Bitcoin ETFs bleed record $6.2 billion in November, Fidelity confirms Hyperliquid Fund trust, and more",
+    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-02-bitcoin-etfs-record-6-2-billion-outflows-november-fidelity-hyperliquid-fund-trust-more-crypto-news-448336",
+    "published_date": "2026-12-03T04:09:18.111406"
+  },
+  {
+    "title": "Spot bitcoin ETF outflow streak hits 10 days as price rebound fades",
+    "link": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
+    "published_date": "2026-12-03T04:09:18.964540"
+  },
+  {
+    "title": "Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms",
+    "link": "https://decrypt.co/384419/bitcoin-price-slips-extreme-fear-persists-fed-rate-hike-looms",
+    "published_date": "2026-12-03T04:09:19.439195"
   }
 ]
