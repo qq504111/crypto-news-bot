@@ -1,45 +1,5 @@
 [
   {
-    "title": "House Committee advances Strategic Bitcoin Reserve bill with narrow path to passage",
-    "link": "https://www.theblock.co/news/regulation/2026-11-25-house-committee-advances-strategic-bitcoin-reserve-bill-446778",
-    "published_date": "2026-11-26T05:20:08.873166"
-  },
-  {
-    "title": "UK Regulator Cites Binance Hack as It Plans Tougher DeFi Rules Than US and EU: Report",
-    "link": "https://decrypt.co/384027/uk-regulator-cites-binance-hack-as-it-plans-tougher-defi-rules-than-us-and-eu-report",
-    "published_date": "2026-11-26T15:38:13.205193"
-  },
-  {
-    "title": "Bitcoin ETFs are bleeding cash and the Fed is unlikely to help",
-    "link": "https://www.coindesk.com/daybook-us/2026/11/26/bitcoin-etfs-are-bleeding-cash-and-the-fed-is-unlikely-to-help",
-    "published_date": "2026-11-26T15:38:13.942709"
-  },
-  {
-    "title": "Spot bitcoin ETFs on track for worst month on record as bear market drags on",
-    "link": "https://www.theblock.co/news/markets/2026-11-26-spot-bitcoin-etfs-worst-month-november-446814",
-    "published_date": "2026-11-26T15:38:14.347216"
-  },
-  {
-    "title": "Europe’s only spot bitcoin ETF starts trading in Switzerland, BIT says",
-    "link": "https://www.theblock.co/news/markets/2026-11-26-swiss-bitcoin-etf-bbit-begins-trading-europes-only-446724",
-    "published_date": "2026-11-26T15:38:14.748130"
-  },
-  {
-    "title": "Fidelity files for Chainlink ETF, Musk’s X wins ruling in alleged bitcoin content-farm case, and more",
-    "link": "https://www.theblock.co/newsletters/the-daily/2026-11-26-fidelity-chainlink-etf-musk-x-ruling-alleged-bitcoin-content-farm-case-more-crypto-news-446755",
-    "published_date": "2026-11-26T15:38:15.153093"
-  },
-  {
-    "title": "Ripple is worth $90 a share to one fund and $300 to another, SEC filings show",
-    "link": "https://www.coindesk.com/markets/2026/11/26/ripple-is-worth-usd90-a-share-to-one-fund-and-usd300-to-another-sec-filings-show",
-    "published_date": "2026-11-27T00:25:00.902260"
-  },
-  {
-    "title": "Bitcoin Holds Above $60K as Death Cross Clouds Thanksgiving Recovery",
-    "link": "https://decrypt.co/384079/bitcoin-holds-above-60k-as-death-cross-clouds-thanksgiving-recovery",
-    "published_date": "2026-11-27T00:25:01.188497"
-  },
-  {
     "title": "JPMorgan flags bitcoin ‘capitulation,’ Democrats push back on SEC’s crypto plans, and more",
     "link": "https://www.theblock.co/newsletters/the-daily/2026-11-26-jpmorgan-bitcoin-capitulation-democrats-sec-crypto-plans-more-news-447025",
     "published_date": "2026-11-27T08:57:25.645580"
@@ -153,5 +113,30 @@
     "title": "Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms",
     "link": "https://decrypt.co/384419/bitcoin-price-slips-extreme-fear-persists-fed-rate-hike-looms",
     "published_date": "2026-12-03T04:09:19.439195"
+  },
+  {
+    "title": "The U.S. just issued a quantum security warning that could put bitcoin’s math to the test",
+    "link": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk",
+    "published_date": "2026-12-04T05:28:43.080186"
+  },
+  {
+    "title": "ApeCoin Drops to Record Low After ApeChain Exploit Conjures 268M APE",
+    "link": "https://decrypt.co/384472/apecoin-drops-to-record-low-after-apechain-exploit-conjures-268m-ape",
+    "published_date": "2026-12-04T05:28:43.430407"
+  },
+  {
+    "title": "As bitcoin wilts, there’s one crypto-market sector that’s forging ahead",
+    "link": "https://www.coindesk.com/daybook-us/2026/12/03/as-bitcoin-wilts-there-s-one-crypto-market-sector-that-s-forging-ahead",
+    "published_date": "2026-12-04T05:28:44.185667"
+  },
+  {
+    "title": "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
+    "link": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
+    "published_date": "2026-12-04T05:28:44.725872"
+  },
+  {
+    "title": "Bitcoin plunges 15% amid renewed cryptography warnings as liquidations top $2 billion",
+    "link": "https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627",
+    "published_date": "2026-12-04T05:28:45.070188"
   }
 ]
