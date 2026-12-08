@@ -1,20 +1,5 @@
 [
   {
-    "title": "LayerZero developing hash-based prover to add second post-quantum path",
-    "link": "https://www.theblock.co/news/ecosystems/2026-11-30-layerzero-second-post-quantum-path-447648",
-    "published_date": "2026-11-30T15:59:47.741961"
-  },
-  {
-    "title": "Michael Saylor’s Strategy adds another $71.5 million worth of bitcoin as paper losses remain in the billions",
-    "link": "https://www.theblock.co/news/business/2026-11-30-michael-saylor-strategy-buys-more-bitcoin-holdings-remain-underwater-447662",
-    "published_date": "2026-11-30T15:59:48.065158"
-  },
-  {
-    "title": "Malaysia’s first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in",
-    "link": "https://www.coindesk.com/business/2026/11/30/malaysia-s-first-spot-bitcoin-etf-gives-retail-investors-a-shariah-compliant-way-to-buy-in",
-    "published_date": "2026-11-30T15:59:48.756508"
-  },
-  {
     "title": "Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows",
     "link": "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656",
     "published_date": "2026-12-01T06:41:36.085646"
@@ -208,5 +193,30 @@
     "title": "XRP Ledger tests quantum-safe security without restarting its network",
     "link": "https://www.coindesk.com/tech/2026/12/07/xrp-ledger-tests-quantum-safe-security-without-restarting-its-network",
     "published_date": "2026-12-07T11:22:28.503537"
+  },
+  {
+    "title": "TD Cowen says crypto slump, unlike 2008 financial crisis, puts no pressure on Congress to pass Clarity Act",
+    "link": "https://www.theblock.co/news/regulation/2026-12-07-td-cowen-crypto-slump-2008-financial-crisis-clarity-act-451159",
+    "published_date": "2026-12-08T00:42:03.938341"
+  },
+  {
+    "title": "Michael Saylor’s Strategy buys another 500 BTC despite $24 billion in unrealized bitcoin losses amid AI fears",
+    "link": "https://www.theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894",
+    "published_date": "2026-12-08T00:42:04.185042"
+  },
+  {
+    "title": "BlackRock, Coinbase and Strategy back Bitcoin developers’ quantum security push",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113",
+    "published_date": "2026-12-08T00:42:04.433407"
+  },
+  {
+    "title": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
+    "link": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears",
+    "published_date": "2026-12-08T00:42:04.697208"
+  },
+  {
+    "title": "Tesla Stock Crashes as SpaceX Merger Talks End—What Happens to Their $1.4 Billion in Bitcoin?",
+    "link": "https://decrypt.co/384723/tesla-stock-crashes-spacex-merger-talks-end-what-happens-bitcoin",
+    "published_date": "2026-12-08T00:42:04.947399"
   }
 ]
