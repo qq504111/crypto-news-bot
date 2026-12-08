@@ -1,30 +1,5 @@
 [
   {
-    "title": "Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows",
-    "link": "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656",
-    "published_date": "2026-12-01T06:41:36.085646"
-  },
-  {
-    "title": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November",
-    "link": "https://decrypt.co/384267/bitcoin-worst-month-since-june-2022-price-crashes",
-    "published_date": "2026-12-01T06:41:36.899973"
-  },
-  {
-    "title": "Zcash holders favor faster 20-second blocks as Foundry seeks mining fixes first",
-    "link": "https://www.coindesk.com/tech/2026/12/01/zcash-holders-favor-faster-20-second-blocks-as-foundry-seeks-mining-fixes-first",
-    "published_date": "2026-12-01T06:41:37.832713"
-  },
-  {
-    "title": "U.S. Senate committee advances CFTC nominees to final vote",
-    "link": "https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote",
-    "published_date": "2026-12-01T06:41:38.659305"
-  },
-  {
-    "title": "CFTC nominees clear Senate Committee as prediction markets, staffing take center stage",
-    "link": "https://www.theblock.co/news/regulation/2026-11-30-cftc-nominees-clear-senate-committee-prediction-markets-staffing-take-center-stage-448148",
-    "published_date": "2026-12-01T06:41:39.092942"
-  },
-  {
     "title": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
     "link": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation",
     "published_date": "2026-12-02T04:11:58.266268"
@@ -218,5 +193,30 @@
     "title": "Tesla Stock Crashes as SpaceX Merger Talks End—What Happens to Their $1.4 Billion in Bitcoin?",
     "link": "https://decrypt.co/384723/tesla-stock-crashes-spacex-merger-talks-end-what-happens-bitcoin",
     "published_date": "2026-12-08T00:42:04.947399"
+  },
+  {
+    "title": "Bitcoin developers propose new security upgrade as cryptography fears rock markets",
+    "link": "https://www.coindesk.com/business/2026/12/07/bitcoin-developers-propose-new-security-upgrade-as-cryptography-fears-rock-markets",
+    "published_date": "2026-12-08T11:43:57.224642"
+  },
+  {
+    "title": "Musk says bitcoin holders needn’t panic over quantum threats, BlackRock and others back Bitcoin’s security push, and more",
+    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-08-musk-says-bitcoin-holders-neednt-panic-over-quantum-threats-blackrock-and-others-back-bitcoins-security-push-and-more-451174",
+    "published_date": "2026-12-08T11:43:57.505243"
+  },
+  {
+    "title": "Bitcoin developers detail post-quantum upgrade as industry giants pledge support for security efforts",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186",
+    "published_date": "2026-12-08T11:43:57.782746"
+  },
+  {
+    "title": "BlackRock, Coinbase and Galaxy Throw Weight Behind Bitcoin Quantum Defense Plan",
+    "link": "https://decrypt.co/384739/blackrock-coinbase-galaxy-bitcoin-quantum-defense-plan",
+    "published_date": "2026-12-08T11:43:58.055255"
+  },
+  {
+    "title": "XRP Ledger's quantum-security push reaches third signature system in five days",
+    "link": "https://www.coindesk.com/tech/2026/12/08/xrp-ledger-s-quantum-security-push-reaches-third-signature-system-in-five-days",
+    "published_date": "2026-12-08T11:43:58.479548"
   }
 ]
