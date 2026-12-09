@@ -1,30 +1,5 @@
 [
   {
-    "title": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
-    "link": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation",
-    "published_date": "2026-12-02T04:11:58.266268"
-  },
-  {
-    "title": "Uphold buys DLT Finance to expand into regulated tokenized securities in Europe",
-    "link": "https://www.coindesk.com/business/2026/12/01/uphold-buys-dlt-finance-to-expand-into-regulated-tokenized-securities-in-europe",
-    "published_date": "2026-12-02T04:11:59.071979"
-  },
-  {
-    "title": "WisdomTree wins UK regulatory approval to operate as a registered crypto provider",
-    "link": "https://www.coindesk.com/policy/2026/12/01/wisdomtree-wins-uk-regulatory-approval-to-operate-as-a-registered-crypto-provider",
-    "published_date": "2026-12-02T04:11:59.735962"
-  },
-  {
-    "title": "Senate panel advances Trump’s SEC nominees Johnson and Levine to full Senate vote",
-    "link": "https://www.theblock.co/news/regulation/2026-12-01-senate-panel-advances-trump-sec-nominees-johnson-levine-full-senate-vote-448324",
-    "published_date": "2026-12-02T04:12:00.095564"
-  },
-  {
-    "title": "Fidelity confirms Hyperliquid Fund trust filing, stays quiet on spot HYPE ETF plans",
-    "link": "https://www.theblock.co/news/markets/2026-12-01-fidelity-confirms-hyperliquid-fund-trust-filing-quiet-spot-hype-etf-plans-448272",
-    "published_date": "2026-12-02T04:12:00.461793"
-  },
-  {
     "title": "Trump-linked USD1’s administrator moves $28 million out of Binance hacker’s wallet",
     "link": "https://www.coindesk.com/markets/2026/12/02/trump-linked-usd1-s-administrator-moves-usd28-million-out-of-binance-hacker-s-wallet",
     "published_date": "2026-12-03T04:09:17.129199"
@@ -243,5 +218,20 @@
     "title": "U.S. Senate advances new SEC, CFTC commissioners to final confirmation vote",
     "link": "https://www.coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each",
     "published_date": "2026-12-08T23:19:43.162246"
+  },
+  {
+    "title": "CFTC Chair Selig signals more crypto regulation ahead, pledges protections for software developers",
+    "link": "https://www.theblock.co/news/regulation/2026-12-08-cftc-selig-signals-more-crypto-regulation-452540",
+    "published_date": "2026-12-09T07:50:16.506171"
+  },
+  {
+    "title": "SEC closed an inquiry into Trump-backed World Liberty Financial weeks after inauguration, report finds",
+    "link": "https://www.theblock.co/news/regulation/2026-12-08-sec-closed-inquiry-into-trump-world-liberty-financial-weeks-after-inauguration-report-451566",
+    "published_date": "2026-12-09T07:50:16.922533"
+  },
+  {
+    "title": "Tempo launches post-quantum security group with Coinbase, Stripe and others",
+    "link": "https://www.theblock.co/news/business/2026-12-08-tempo-post-quantum-group-451229",
+    "published_date": "2026-12-09T07:50:17.350411"
   }
 ]
