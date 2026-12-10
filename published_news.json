@@ -1,30 +1,5 @@
 [
   {
-    "title": "Trump-linked USD1’s administrator moves $28 million out of Binance hacker’s wallet",
-    "link": "https://www.coindesk.com/markets/2026/12/02/trump-linked-usd1-s-administrator-moves-usd28-million-out-of-binance-hacker-s-wallet",
-    "published_date": "2026-12-03T04:09:17.129199"
-  },
-  {
-    "title": "Fireblocks Pitches a Quantum-Safe Bitcoin Fix That Needs No Network Upgrade",
-    "link": "https://decrypt.co/384288/fireblocks-quantum-safe-bitcoin-fix-needs-no-network-upgrade",
-    "published_date": "2026-12-03T04:09:17.628243"
-  },
-  {
-    "title": "Bitcoin ETFs bleed record $6.2 billion in November, Fidelity confirms Hyperliquid Fund trust, and more",
-    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-02-bitcoin-etfs-record-6-2-billion-outflows-november-fidelity-hyperliquid-fund-trust-more-crypto-news-448336",
-    "published_date": "2026-12-03T04:09:18.111406"
-  },
-  {
-    "title": "Spot bitcoin ETF outflow streak hits 10 days as price rebound fades",
-    "link": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
-    "published_date": "2026-12-03T04:09:18.964540"
-  },
-  {
-    "title": "Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms",
-    "link": "https://decrypt.co/384419/bitcoin-price-slips-extreme-fear-persists-fed-rate-hike-looms",
-    "published_date": "2026-12-03T04:09:19.439195"
-  },
-  {
     "title": "The U.S. just issued a quantum security warning that could put bitcoin’s math to the test",
     "link": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk",
     "published_date": "2026-12-04T05:28:43.080186"
@@ -258,5 +233,30 @@
     "title": "Spot bitcoin ETFs scoop up $418 million in biggest daily inflow in over a month",
     "link": "https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566",
     "published_date": "2026-12-09T23:13:28.874269"
+  },
+  {
+    "title": "Fed raises interest rates by 25 basis points, expects at least two more hikes next year",
+    "link": "https://www.coindesk.com/markets/2026/12/09/fed-raises-benchmark-interest-rates-by-25-basis-points-as-expected",
+    "published_date": "2026-12-10T11:28:26.362193"
+  },
+  {
+    "title": "New Lummis bill would bar bitcoin ETFs from ditching coins after a quantum fork",
+    "link": "https://www.coindesk.com/markets/2026/12/10/new-lummis-bill-would-bar-bitcoin-etfs-from-ditching-coins-after-a-quantum-fork",
+    "published_date": "2026-12-10T11:28:26.976176"
+  },
+  {
+    "title": "Google researchers model 21-second quantum-computer attack on Bitcoin keys. But the machines don't exist",
+    "link": "https://www.coindesk.com/tech/2026/12/09/google-researchers-model-21-second-quantum-computer-attack-on-bitcoin-keys-but-the-machines-don-t-exist",
+    "published_date": "2026-12-10T11:28:27.585431"
+  },
+  {
+    "title": "Upbit moves bitcoin holdings to new cold wallets in preemptive security measure against cryptographic threats",
+    "link": "https://www.theblock.co/news/business/2026-12-10-upbit-moves-bitcoin-holdings-to-new-wallets-453197",
+    "published_date": "2026-12-10T11:28:27.858819"
+  },
+  {
+    "title": "CryptoQuant says Bitcoin’s quantum upgrade could take all of 2027 or longer, 83 crypto firms join forces on post-quantum security, and more",
+    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-10-cryptoquant-bitcoin-quantum-upgrade-2027-or-longer-83-crypto-firms-post-quantum-security-more-news-453114",
+    "published_date": "2026-12-10T11:28:28.125513"
   }
 ]
