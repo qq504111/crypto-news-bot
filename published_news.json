@@ -1,55 +1,5 @@
 [
   {
-    "title": "The U.S. just issued a quantum security warning that could put bitcoin’s math to the test",
-    "link": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk",
-    "published_date": "2026-12-04T05:28:43.080186"
-  },
-  {
-    "title": "ApeCoin Drops to Record Low After ApeChain Exploit Conjures 268M APE",
-    "link": "https://decrypt.co/384472/apecoin-drops-to-record-low-after-apechain-exploit-conjures-268m-ape",
-    "published_date": "2026-12-04T05:28:43.430407"
-  },
-  {
-    "title": "As bitcoin wilts, there’s one crypto-market sector that’s forging ahead",
-    "link": "https://www.coindesk.com/daybook-us/2026/12/03/as-bitcoin-wilts-there-s-one-crypto-market-sector-that-s-forging-ahead",
-    "published_date": "2026-12-04T05:28:44.185667"
-  },
-  {
-    "title": "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
-    "link": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
-    "published_date": "2026-12-04T05:28:44.725872"
-  },
-  {
-    "title": "Bitcoin plunges 15% amid renewed cryptography warnings as liquidations top $2 billion",
-    "link": "https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627",
-    "published_date": "2026-12-04T05:28:45.070188"
-  },
-  {
-    "title": "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%",
-    "link": "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4",
-    "published_date": "2026-12-04T14:03:04.439133"
-  },
-  {
-    "title": "Bitcoin ETFs shed $716 million as volume spikes amid ‘largest capitulation day ever’",
-    "link": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147",
-    "published_date": "2026-12-04T14:03:04.769755"
-  },
-  {
-    "title": "The Record Bitcoin ETF Exodus Isn’t Entirely What It Looks Like, Analysts Say",
-    "link": "https://decrypt.co/384446/record-bitcoin-etf-exodus-isnt-entirely-what-it-looks-like-analysts",
-    "published_date": "2026-12-04T14:03:05.049972"
-  },
-  {
-    "title": "Quantum security scare aside, don’t forget the dollar and U.S. payrolls data",
-    "link": "https://www.coindesk.com/daybook-us/2026/12/04/quantum-security-scare-aside-don-t-forget-the-dollar-and-u-s-payrolls-data",
-    "published_date": "2026-12-04T14:03:05.739702"
-  },
-  {
-    "title": "CFTC proposes new protections for retail investors as it embraces prediction markets",
-    "link": "https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets",
-    "published_date": "2026-12-04T14:03:06.196511"
-  },
-  {
     "title": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
     "link": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf",
     "published_date": "2026-12-04T22:06:50.183048"
@@ -283,5 +233,30 @@
     "title": "Selling everything is not a security plan",
     "link": "https://www.coindesk.com/opinion/2026/12/10/selling-everything-is-not-a-security-plan",
     "published_date": "2026-12-11T04:41:29.465433"
+  },
+  {
+    "title": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year",
+    "link": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
+    "published_date": "2026-12-11T21:46:54.672220"
+  },
+  {
+    "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
+    "link": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
+    "published_date": "2026-12-11T21:46:54.957863"
+  },
+  {
+    "title": "Bitcoin ETF Buyers Return With $632M in Two Days as BTC Tests $50K",
+    "link": "https://decrypt.co/384862/bitcoin-etf-buyers-return-with-632m-as-bitcoin-tests-50k",
+    "published_date": "2026-12-11T21:46:55.238362"
+  },
+  {
+    "title": "Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds—But There's a Big If",
+    "link": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
+    "published_date": "2026-12-11T21:46:55.519433"
+  },
+  {
+    "title": "AI is solving the math that once seemed impossible. What does that mean for Bitcoin in 2027?",
+    "link": "https://www.coindesk.com/tech/2026/12/11/ai-is-solving-the-math-that-once-seemed-impossible-what-does-that-mean-for-bitcoin-in-2027",
+    "published_date": "2026-12-11T21:46:56.337955"
   }
 ]
