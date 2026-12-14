@@ -1,10 +1,5 @@
 [
   {
-    "title": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase",
-    "link": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824",
-    "published_date": "2026-12-07T01:59:45.191080"
-  },
-  {
     "title": "Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
     "link": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
     "published_date": "2026-12-07T11:22:27.400793"
@@ -233,5 +228,10 @@
     "title": "Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks",
     "link": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks",
     "published_date": "2026-12-13T19:24:25.165381"
+  },
+  {
+    "title": "Bitcoin's 'SHRINCS' quantum plan could actually shrink wallet security, one crypto CEO warns",
+    "link": "https://www.coindesk.com/tech/2026/12/14/bitcoin-s-shrincs-quantum-plan-could-actually-shrink-wallet-security-one-crypto-ceo-warns",
+    "published_date": "2026-12-14T08:41:38.003602"
   }
 ]
