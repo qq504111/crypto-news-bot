@@ -1,55 +1,5 @@
 [
   {
-    "title": "Bitcoin developers propose new security upgrade as cryptography fears rock markets",
-    "link": "https://www.coindesk.com/business/2026/12/07/bitcoin-developers-propose-new-security-upgrade-as-cryptography-fears-rock-markets",
-    "published_date": "2026-12-08T11:43:57.224642"
-  },
-  {
-    "title": "Musk says bitcoin holders needn’t panic over quantum threats, BlackRock and others back Bitcoin’s security push, and more",
-    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-08-musk-says-bitcoin-holders-neednt-panic-over-quantum-threats-blackrock-and-others-back-bitcoins-security-push-and-more-451174",
-    "published_date": "2026-12-08T11:43:57.505243"
-  },
-  {
-    "title": "Bitcoin developers detail post-quantum upgrade as industry giants pledge support for security efforts",
-    "link": "https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186",
-    "published_date": "2026-12-08T11:43:57.782746"
-  },
-  {
-    "title": "BlackRock, Coinbase and Galaxy Throw Weight Behind Bitcoin Quantum Defense Plan",
-    "link": "https://decrypt.co/384739/blackrock-coinbase-galaxy-bitcoin-quantum-defense-plan",
-    "published_date": "2026-12-08T11:43:58.055255"
-  },
-  {
-    "title": "XRP Ledger's quantum-security push reaches third signature system in five days",
-    "link": "https://www.coindesk.com/tech/2026/12/08/xrp-ledger-s-quantum-security-push-reaches-third-signature-system-in-five-days",
-    "published_date": "2026-12-08T11:43:58.479548"
-  },
-  {
-    "title": "Department of Labor clears regulatory path for crypto in 401(k)s despite volatility concerns",
-    "link": "https://www.theblock.co/news/regulation/2026-12-08-department-of-labor-clears-regulatory-path-for-crypto-in-401ks-despite-volatility-concerns-451607",
-    "published_date": "2026-12-08T23:19:41.110423"
-  },
-  {
-    "title": "SEC proposes broker-dealer custody and capital rules for crypto, sets test for 20% haircut",
-    "link": "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551",
-    "published_date": "2026-12-08T23:19:41.407911"
-  },
-  {
-    "title": "Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security",
-    "link": "https://decrypt.co/384846/bitcoin-developers-plan-b-quantum-computers-break-future-security",
-    "published_date": "2026-12-08T23:19:41.716710"
-  },
-  {
-    "title": "U.S. SEC pushes framework for broker-dealers handling tokenized assets, non-security crypto",
-    "link": "https://www.coindesk.com/policy/2026/12/08/u-s-sec-proposes-framework-for-broker-dealers-handling-non-security-tokenized-assets",
-    "published_date": "2026-12-08T23:19:42.382927"
-  },
-  {
-    "title": "U.S. Senate advances new SEC, CFTC commissioners to final confirmation vote",
-    "link": "https://www.coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each",
-    "published_date": "2026-12-08T23:19:43.162246"
-  },
-  {
     "title": "CFTC Chair Selig signals more crypto regulation ahead, pledges protections for software developers",
     "link": "https://www.theblock.co/news/regulation/2026-12-08-cftc-selig-signals-more-crypto-regulation-452540",
     "published_date": "2026-12-09T07:50:16.506171"
@@ -208,5 +158,30 @@
     "title": "Twenty-four U.S. states sue CFTC over prediction markets 'public interest' rule",
     "link": "https://www.coindesk.com/policy/2026/12/14/twenty-four-u-s-states-sue-cftc-over-prediction-markets-public-interest-rule",
     "published_date": "2026-12-15T06:20:51.621291"
+  },
+  {
+    "title": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization",
+    "link": "https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization",
+    "published_date": "2026-12-16T02:33:13.040985"
+  },
+  {
+    "title": "U.S. CFTC weighs wider trading hours, hearing from crypto veterans in 24/7 action",
+    "link": "https://www.coindesk.com/policy/2026/12/15/u-s-cftc-weighs-wider-trading-hours-hearing-from-crypto-veterans-in-24-7-action",
+    "published_date": "2026-12-16T02:33:14.022958"
+  },
+  {
+    "title": "SEC no-action letter opens the door for WisdomTree’s tokenized 500-company ETF",
+    "link": "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657",
+    "published_date": "2026-12-16T02:33:14.518228"
+  },
+  {
+    "title": "RedStone, Securitize test post-quantum signatures for data from BlackRock’s BUIDL and other tokenized funds on Ethereum",
+    "link": "https://www.theblock.co/news/defi/2026-12-15-redstone-securitize-test-post-quantum-signatures-for-data-from-blackrocks-buidl-and-other-tokenized-funds-on-ethereum-455426",
+    "published_date": "2026-12-16T02:33:14.968503"
+  },
+  {
+    "title": "Vitalik Buterin proposes 160-bit security target for Ethereum to make network AI-proof",
+    "link": "https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403",
+    "published_date": "2026-12-16T02:33:15.465646"
   }
 ]
