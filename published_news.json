@@ -1,30 +1,5 @@
 [
   {
-    "title": "Fed raises interest rates by 25 basis points, expects at least two more hikes next year",
-    "link": "https://www.coindesk.com/markets/2026/12/09/fed-raises-benchmark-interest-rates-by-25-basis-points-as-expected",
-    "published_date": "2026-12-10T11:28:26.362193"
-  },
-  {
-    "title": "New Lummis bill would bar bitcoin ETFs from ditching coins after a quantum fork",
-    "link": "https://www.coindesk.com/markets/2026/12/10/new-lummis-bill-would-bar-bitcoin-etfs-from-ditching-coins-after-a-quantum-fork",
-    "published_date": "2026-12-10T11:28:26.976176"
-  },
-  {
-    "title": "Google researchers model 21-second quantum-computer attack on Bitcoin keys. But the machines don't exist",
-    "link": "https://www.coindesk.com/tech/2026/12/09/google-researchers-model-21-second-quantum-computer-attack-on-bitcoin-keys-but-the-machines-don-t-exist",
-    "published_date": "2026-12-10T11:28:27.585431"
-  },
-  {
-    "title": "Upbit moves bitcoin holdings to new cold wallets in preemptive security measure against cryptographic threats",
-    "link": "https://www.theblock.co/news/business/2026-12-10-upbit-moves-bitcoin-holdings-to-new-wallets-453197",
-    "published_date": "2026-12-10T11:28:27.858819"
-  },
-  {
-    "title": "CryptoQuant says Bitcoin’s quantum upgrade could take all of 2027 or longer, 83 crypto firms join forces on post-quantum security, and more",
-    "link": "https://www.theblock.co/newsletters/the-daily/2026-12-10-cryptoquant-bitcoin-quantum-upgrade-2027-or-longer-83-crypto-firms-post-quantum-security-more-news-453114",
-    "published_date": "2026-12-10T11:28:28.125513"
-  },
-  {
     "title": "Bitcoin long liquidations near $10 billion in Q4, second-highest on record",
     "link": "https://www.theblock.co/news/markets/2026-12-10-bitcoin-long-liquidations-near-10-billion-q4-second-highest-on-record-454274",
     "published_date": "2026-12-11T04:41:26.385140"
@@ -188,5 +163,10 @@
     "title": "SEC clarifies certain lending pools fall outside securities registration requirements",
     "link": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
     "published_date": "2026-12-17T02:42:09.162431"
+  },
+  {
+    "title": "Avalanche unveils Quill to bring post-quantum security to multisig wallets",
+    "link": "https://www.theblock.co/news/ecosystems/2026-12-17-avalanche-unveils-quill-bring-post-quantum-security-multisig-wallets-455835",
+    "published_date": "2026-12-17T15:58:59.155160"
   }
 ]
