@@ -1,15 +1,5 @@
 [
   {
-    "title": "Reports of bitcoin's death have always been greatly exaggerated",
-    "link": "https://www.coindesk.com/opinion/2026/12/11/reports-of-bitcoin-s-death-have-always-been-greatly-exaggerated",
-    "published_date": "2026-12-12T11:45:16.776711"
-  },
-  {
-    "title": "Washington judge rules Coinbase staking is not a security, ends 3.5-year legal battle",
-    "link": "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684",
-    "published_date": "2026-12-12T11:45:17.213620"
-  },
-  {
     "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
     "link": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
     "published_date": "2026-12-13T04:05:43.322200"
@@ -153,5 +143,10 @@
     "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
     "link": "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
     "published_date": "2026-12-19T00:19:26.301473"
+  },
+  {
+    "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
+    "link": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
+    "published_date": "2026-12-19T20:07:08.523091"
   }
 ]
