@@ -1,15 +1,5 @@
 [
   {
-    "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
-    "link": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
-    "published_date": "2026-12-13T04:05:43.322200"
-  },
-  {
-    "title": "‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
-    "link": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
-    "published_date": "2026-12-13T04:05:43.630139"
-  },
-  {
     "title": "Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks",
     "link": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks",
     "published_date": "2026-12-13T19:24:25.165381"
@@ -153,5 +143,10 @@
     "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
     "link": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
     "published_date": "2026-12-19T23:19:38.962375"
+  },
+  {
+    "title": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
+    "link": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
+    "published_date": "2026-12-20T15:07:59.820317"
   }
 ]
