@@ -1,10 +1,5 @@
 [
   {
-    "title": "Bitcoin's 'SHRINCS' quantum plan could actually shrink wallet security, one crypto CEO warns",
-    "link": "https://www.coindesk.com/tech/2026/12/14/bitcoin-s-shrincs-quantum-plan-could-actually-shrink-wallet-security-one-crypto-ceo-warns",
-    "published_date": "2026-12-14T08:41:38.003602"
-  },
-  {
     "title": "Etherscan says attackers exploited two Microsoft flaws on some of its servers",
     "link": "https://www.theblock.co/news/defi/2026-12-14-etherscan-microsoft-exploitation-vulnerabilities-455127",
     "published_date": "2026-12-15T06:20:50.465574"
@@ -148,5 +143,20 @@
     "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
     "link": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
     "published_date": "2026-12-20T22:44:19.870795"
+  },
+  {
+    "title": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
+    "link": "https://www.coindesk.com/tech/2026/12/21/bitcoin-developers-propose-new-ways-to-protect-btc-without-retiring-existing-security",
+    "published_date": "2026-12-21T18:44:29.717847"
+  },
+  {
+    "title": "Ethereum plans to suspend security penalty over quantum attack concerns",
+    "link": "https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns",
+    "published_date": "2026-12-21T18:44:30.241055"
+  },
+  {
+    "title": "Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks",
+    "link": "https://www.theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325",
+    "published_date": "2026-12-21T18:44:30.516234"
   }
 ]
