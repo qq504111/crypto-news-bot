@@ -1,20 +1,5 @@
 [
   {
-    "title": "Etherscan says attackers exploited two Microsoft flaws on some of its servers",
-    "link": "https://www.theblock.co/news/defi/2026-12-14-etherscan-microsoft-exploitation-vulnerabilities-455127",
-    "published_date": "2026-12-15T06:20:50.465574"
-  },
-  {
-    "title": "AI Hackers Exploit Microsoft Flaw to Breach NASA, US Government Agencies",
-    "link": "https://decrypt.co/385072/ai-hackers-exploit-microsoft-flaw-breach-nasa-government",
-    "published_date": "2026-12-15T06:20:50.918019"
-  },
-  {
-    "title": "Twenty-four U.S. states sue CFTC over prediction markets 'public interest' rule",
-    "link": "https://www.coindesk.com/policy/2026/12/14/twenty-four-u-s-states-sue-cftc-over-prediction-markets-public-interest-rule",
-    "published_date": "2026-12-15T06:20:51.621291"
-  },
-  {
     "title": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization",
     "link": "https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization",
     "published_date": "2026-12-16T02:33:13.040985"
@@ -163,5 +148,15 @@
     "title": "SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets",
     "link": "https://www.coindesk.com/business/2026/12/21/sec-scraps-20-year-old-wall-street-stock-trading-rule-opening-door-to-blockchain-markets",
     "published_date": "2026-12-22T01:14:25.313198"
+  },
+  {
+    "title": "Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
+    "link": "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules",
+    "published_date": "2026-12-22T15:39:51.552086"
+  },
+  {
+    "title": "Live updates: Bitcoin steady near $45,000 as tech sector stumbles",
+    "link": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles",
+    "published_date": "2026-12-22T15:39:52.019637"
   }
 ]
