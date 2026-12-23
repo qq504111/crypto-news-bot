@@ -1,55 +1,5 @@
 [
   {
-    "title": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization",
-    "link": "https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization",
-    "published_date": "2026-12-16T02:33:13.040985"
-  },
-  {
-    "title": "U.S. CFTC weighs wider trading hours, hearing from crypto veterans in 24/7 action",
-    "link": "https://www.coindesk.com/policy/2026/12/15/u-s-cftc-weighs-wider-trading-hours-hearing-from-crypto-veterans-in-24-7-action",
-    "published_date": "2026-12-16T02:33:14.022958"
-  },
-  {
-    "title": "SEC no-action letter opens the door for WisdomTree’s tokenized 500-company ETF",
-    "link": "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657",
-    "published_date": "2026-12-16T02:33:14.518228"
-  },
-  {
-    "title": "RedStone, Securitize test post-quantum signatures for data from BlackRock’s BUIDL and other tokenized funds on Ethereum",
-    "link": "https://www.theblock.co/news/defi/2026-12-15-redstone-securitize-test-post-quantum-signatures-for-data-from-blackrocks-buidl-and-other-tokenized-funds-on-ethereum-455426",
-    "published_date": "2026-12-16T02:33:14.968503"
-  },
-  {
-    "title": "Vitalik Buterin proposes 160-bit security target for Ethereum to make network AI-proof",
-    "link": "https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403",
-    "published_date": "2026-12-16T02:33:15.465646"
-  },
-  {
-    "title": "BlackRock expands reach of iShares ETFs with Coinbase's tokenized funds on Base",
-    "link": "https://www.coindesk.com/tokenization/2026/12/16/blackrock-expands-reach-of-ishares-etfs-with-coinbase-s-tokenized-funds-on-base",
-    "published_date": "2026-12-16T14:04:07.085938"
-  },
-  {
-    "title": "Ether's slump leaves Tether's USDT as crypto's second-largest token",
-    "link": "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token",
-    "published_date": "2026-12-16T14:04:07.843694"
-  },
-  {
-    "title": "Securitize’s tokenized funds can now be used as DeFi collateral on Injective",
-    "link": "https://www.theblock.co/news/business/2026-12-16-securitize-injective-tokenized-funds-hinc-stac-scope-455710",
-    "published_date": "2026-12-16T14:04:08.199635"
-  },
-  {
-    "title": "Coinbase launches tokens tracking BlackRock’s IBIT and 10 other iShares ETFs on Base",
-    "link": "https://www.theblock.co/news/markets/2026-12-16-coinbase-tokenized-blackrock-ishares-etfs-base-455714",
-    "published_date": "2026-12-16T14:04:08.554621"
-  },
-  {
-    "title": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
-    "link": "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal",
-    "published_date": "2026-12-16T14:04:08.914708"
-  },
-  {
     "title": "Initia hit with $3.5 million exploit in third attack in less than two months",
     "link": "https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821",
     "published_date": "2026-12-16T22:17:10.333759"
@@ -173,5 +123,10 @@
     "title": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
     "link": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611",
     "published_date": "2026-12-23T01:36:35.056535"
+  },
+  {
+    "title": "SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation",
+    "link": "https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028",
+    "published_date": "2026-12-23T21:27:39.714825"
   }
 ]
